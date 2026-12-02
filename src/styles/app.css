@@ -92,6 +92,13 @@ a:hover {
   gap: var(--space-card);
 }
 
+/* 헤더 오른쪽 위 바로가기 (비버챌린지 결과 조회) */
+.header-top {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--space-unit);
+}
+
 .header-brand {
   display: flex;
   align-items: center;

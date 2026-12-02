@@ -20,6 +20,10 @@ export const TEACHER_CONTACT_TEXT = '게시 중단이나 삭제를 원하면 지
 
 export const BEBRAS_SITE_URL = 'https://www.bebras.kr/'
 
+// 헤더 오른쪽 위 '비버챌린지 결과 조회' 버튼이 여는 주소 (별도 결과 조회 웹 앱)
+export const BEBRAS_RESULT_URL =
+  'https://script.google.com/macros/s/AKfycbyERfsOz6pSXAHjd0qHy4tevGlQBHgzDWIqGOZDh_G0twp8s7NTXNzSm8gnJLGXDLQh/exec'
+
 // 동의 문구를 바꾸면 버전도 바꾼다. 버전은 consents 탭에 함께 저장된다.
 export const CONSENT_VERSION = '2026-11-v1'
 

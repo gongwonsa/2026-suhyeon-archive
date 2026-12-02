@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useMatch } from 'react-router-dom'
-import { INTRO_TEXT, SITE_TITLE } from '../lib/constants'
+import { BEBRAS_RESULT_URL, INTRO_TEXT, SITE_TITLE } from '../lib/constants'
 import { FeedbackLink } from './FeedbackEvent'
 
 // 학생이 그린 전시 캐릭터. 제목 왼쪽은 public/logo-left.png, 오른쪽은 public/logo-right.png.
@@ -31,6 +31,11 @@ export function Header() {
   return (
     <header className="header">
       <div className="page-width">
+        <div className="header-top">
+          <a className="header-link header-link-outline" href={BEBRAS_RESULT_URL} target="_blank" rel="noopener noreferrer">
+            비버챌린지 결과 조회 ↗
+          </a>
+        </div>
         <div className="header-row">
           <div className="header-brand">
             <Logo file="logo-left.png" alt="전시 캐릭터: 텔레비전" />
